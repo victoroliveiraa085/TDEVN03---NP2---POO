@@ -1,0 +1,22 @@
+Descreva os quatro Pilares da programação orientada a objeto ?
+
+1.Abstração.
+Consiste em esconder a complexidade interna e expor apenas o que é relevante para quem usa o objeto.
+Como funciona: Define-se o que um objeto faz sem obrigar quem o utiliza a conhecer como ele faz isso por dentro.
+Exemplo: Ao dirigir um carro, você usa acelerar(), frear() e virar(). Não precisa saber como a injeção eletrônica calcula o combustível ou como o fluido de freio circula.
+
+2.Encapsulamento.
+Consiste em agrupar dados e métodos em uma mesma unidade (classe) e controlar o acesso direto ao estado interno do objeto.
+Como funciona: Atributos sensíveis ficam protegidos (como private ou protected) e só podem ser lidos ou alterados por meio de métodos públicos ou propriedades com validação.
+Exemplo prático: Em uma classe Conta Bancaria, o atributo saldo não deve ser alterado diretamente por qualquer parte do código; operações como sacar(valor) validam se há saldo suficiente antes de descontar.
+
+3.Herança.
+Permite que uma classe (subclasse ou classe filha) reaproveite atributos e comportamentos de outra classe (superclasse ou classe pai), especializando ou estendendo o que for necessário.
+Como funciona: Expressa uma relação do tipo "é um" (por exemplo, um Cachorro é um Animal).
+Exemplo prático: A classe Animal define nome e o método dormir(). As classes Cachorro e Gato herdam esses elementos e adicionam comportamentos próprios, como latir() e miar().
+
+4.Polimorfismo.
+Permite que objetos de diferentes classes respondam à mesma chamada de método de maneiras distintas, de acordo com o tipo real do objeto em execução.
+Como funciona: Costuma ocorrer por meio de sobrescrita de métodos em hierarquias de herança ou pela implementação de interfaces comuns.
+Exemplo prático: Uma coleção de formas geométricas pode chamar calcularArea() em cada item: um Circulo calcula com base no raio, enquanto um Retangulo calcula com base em largura e altura.
+
